@@ -13,7 +13,7 @@ http://192.168.1.30:8787/live/canal9
 
 #EXTINF:-1 tvg-chno="4" tvg-id="Canal.America.TV.(Argentina).ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/america-ar.png?raw=true" tvg-name="America TV" group-title="Argentina",America TV
 # --- Sirve - http://181.115.239.66:8000/play/a00i/index.m3u8
-http://192.168.1.30:8787/hls/universal/america-oficial/index.m3u8
+http://192.168.1.30:8787/live/america-oficial
 
 #EXTINF:-1 tvg-chno="5" tvg-id="Canal7.ar" tvg-name="Canal 7" tvg-logo="https://d3b5jqy5xuub7g.cloudfront.net/wp-content/uploads/2024/04/FichaPragramaCanalSieteCierre-1.jpg?raw=true" group-title="Argentina",Canal 7
 http://192.168.1.30:8787/live/canal7
